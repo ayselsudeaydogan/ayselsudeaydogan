@@ -1,185 +1,108 @@
-
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:49297A,100:8B5CF6&height=230&section=header&text=Aysel%20Sude%20Aydoğan&fontSize=42&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=Software%20Engineering%20%7C%20Artificial%20Intelligence&descAlignY=60&descSize=16"/>
+<img src="assets/header.svg" width="100%" alt="Aysel Sude Aydoğan — Curiosity is my favorite algorithm"/>
 
-<a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=A78BFA&center=true&vCenter=true&width=650&lines=Software+Engineering+Student;CTO+%40+EOAI+Lab;Artificial+Intelligence+%26+Machine+Learning;LLMs+%7C+RAG+%7C+AI+Systems;Turning+Ideas+into+Intelligent+Systems" alt="Typing SVG"/>
-</a>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=19&pause=1400&color=A78BFA&center=true&vCenter=true&width=650&lines=Software+Engineering+Student;Artificial+Intelligence+%26+Machine+Learning;CTO+%40+EOAI+Lab;Always+curious.+Always+building." alt="Software Engineering, AI and technical leadership"/>
 
-<br/>
-
-<a href="https://www.eoailab.com">
-  <img src="https://img.shields.io/badge/EOAI_Lab-CTO-8B5CF6?style=for-the-badge&logoColor=white"/>
-</a>
-<a href="https://www.linkedin.com/in/ayselsudeaydogan">
-  <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-
-<br/>
-
-<img src="https://komarev.com/ghpvc/?username=ayselsudeaydogan&label=Profile%20Views&color=8B5CF6&style=flat-square"/>
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-211A30?style=for-the-badge&logo=linkedin&logoColor=C4B5FD)](https://www.linkedin.com/in/ayselsudeaydogan)
+[![EOAI Lab](https://img.shields.io/badge/EOAI_Lab-211A30?style=for-the-badge&logoColor=C4B5FD)](https://www.eoailab.com)
 
 </div>
 
+## 01 / A little about me
+
+I'm a Software Engineering student based in Istanbul, interested in artificial intelligence, software architecture, and the way technology can solve meaningful problems.
+
+I enjoy understanding how things work beneath the surface, experimenting with new ideas, and turning complex problems into practical software. My work spans machine learning, AI-powered applications, backend development, and technical leadership.
+
+```python
+sude = {
+    "education": "Software Engineering @ ISTUN",
+    "role": "CTO @ EOAI Lab",
+    "interests": ["AI", "ML", "LLMs", "Software Architecture"],
+    "mindset": "Always curious, always building"
+}
+```
+
+## 02 / What I explore
+
+| Artificial Intelligence | Software Engineering |
+| :--- | :--- |
+| LLMs, RAG, prompt engineering and AI applications | Backend development, APIs and system design |
+| **Machine Learning** | **Research & Innovation** |
+| Predictive modelling, explainability and data analysis | Experimentation, emerging technologies and product development |
+
+## 03 / My journey
+
+**CTO · [EOAI Lab](https://www.eoailab.com)**  
+Technical leadership, AI product development and enterprise-owned intelligence.
+
+**AI Unit · Ziraat Teknoloji**  
+Internship experience in machine learning, NLP and AI applications.
+
+**Software Engineering · Istanbul Health and Technology University**  
+English-taught undergraduate programme.
+
+## 04 / Selected work
+
+### EO-Churn Edu
+Explainable machine learning for student dropout risk prediction and early intervention.
+
+`CatBoost` · `SHAP` · `FastAPI` · `PostgreSQL`
+
+<img src="assets/pipeline.svg" width="100%" alt="Data to machine learning to explainability to risk insights"/>
+
+### AI Internship Projects
+Exploring customer churn prediction, semantic search and banking intent classification.
+
+`Python` · `MiniLM` · `ChromaDB`
+
+[Explore repository](https://github.com/ayselsudeaydogan/ai-internship-2026)
+
+<a href="https://www.eoailab.com"><img src="assets/eoai.svg" width="100%" alt="EOAI Lab — Explore our work at eoailab.com"/></a>
+
+## 05 / My toolbox
+
+**Languages**
+
+![Python](https://img.shields.io/badge/Python-211A30?style=for-the-badge&logo=python&logoColor=C4B5FD)
+![C](https://img.shields.io/badge/C-211A30?style=for-the-badge&logo=c&logoColor=C4B5FD)
+![C++](https://img.shields.io/badge/C%2B%2B-211A30?style=for-the-badge&logo=cplusplus&logoColor=C4B5FD)
+![Java](https://img.shields.io/badge/Java-211A30?style=for-the-badge&logo=openjdk&logoColor=C4B5FD)
+![SQL](https://img.shields.io/badge/SQL-211A30?style=for-the-badge&logo=postgresql&logoColor=C4B5FD)
+
+**AI & Data**
+
+![OpenAI](https://img.shields.io/badge/OpenAI_API-211A30?style=for-the-badge&logo=openai&logoColor=C4B5FD)
+![Pandas](https://img.shields.io/badge/Pandas-211A30?style=for-the-badge&logo=pandas&logoColor=C4B5FD)
+![NumPy](https://img.shields.io/badge/NumPy-211A30?style=for-the-badge&logo=numpy&logoColor=C4B5FD)
+![CatBoost](https://img.shields.io/badge/CatBoost-211A30?style=for-the-badge)
+![SHAP](https://img.shields.io/badge/SHAP-211A30?style=for-the-badge)
+![ChromaDB](https://img.shields.io/badge/ChromaDB-211A30?style=for-the-badge)
+
+**Backend & Tools**
+
+![FastAPI](https://img.shields.io/badge/FastAPI-211A30?style=for-the-badge&logo=fastapi&logoColor=C4B5FD)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-211A30?style=for-the-badge&logo=postgresql&logoColor=C4B5FD)
+![Docker](https://img.shields.io/badge/Docker-211A30?style=for-the-badge&logo=docker&logoColor=C4B5FD)
+![Git](https://img.shields.io/badge/Git-211A30?style=for-the-badge&logo=git&logoColor=C4B5FD)
+![Jupyter](https://img.shields.io/badge/Jupyter-211A30?style=for-the-badge&logo=jupyter&logoColor=C4B5FD)
+![VS Code](https://img.shields.io/badge/VS_Code-211A30?style=for-the-badge&logo=visualstudiocode&logoColor=C4B5FD)
+![Colab](https://img.shields.io/badge/Google_Colab-211A30?style=for-the-badge&logo=googlecolab&logoColor=C4B5FD)
+
 ---
-
-## ✦ About Me
-
-I'm a Software Engineering student and the CTO of
-[EOAI Lab](https://www.eoailab.com), passionate about
-artificial intelligence, software engineering, and
-building intelligent systems that solve real-world problems.
-
-My interests lie at the intersection of AI research,
-engineering, and product development. I enjoy transforming
-complex ideas into practical, scalable, and meaningful
-technology.
-
-- 🎓 Software Engineering Student at İSTÜN
-- 🚀 CTO at EOAI Lab
-- 🤖 Building AI-powered applications and intelligent systems
-- 🧠 Exploring LLMs, RAG, and Machine Learning
-- 📊 Working with data-driven solutions and predictive models
-- 💻 Interested in backend development and AI integration
-- 🌱 Continuously learning, experimenting, and building
-
-> Turning curiosity into code, and ideas into intelligent systems.
-
----
-
-## 🧠 Areas of Interest
 
 <div align="center">
 
-![Artificial Intelligence](https://img.shields.io/badge/Artificial_Intelligence-18181B?style=for-the-badge)
-![Machine Learning](https://img.shields.io/badge/Machine_Learning-6D28D9?style=for-the-badge)
-![LLMs](https://img.shields.io/badge/Large_Language_Models-7C3AED?style=for-the-badge)
-![RAG](https://img.shields.io/badge/Retrieval_Augmented_Generation-8B5CF6?style=for-the-badge)
-![Prompt Engineering](https://img.shields.io/badge/Prompt_Engineering-9333EA?style=for-the-badge)
-![AI Systems](https://img.shields.io/badge/AI_Systems-4C1D95?style=for-the-badge)
-![Data Science](https://img.shields.io/badge/Data_Science-5B21B6?style=for-the-badge)
-![Backend Development](https://img.shields.io/badge/Backend_Development-312E81?style=for-the-badge)
+### Let's connect.
 
-</div>
+Ideas, research, collaborations & everything in between.
 
----
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-211A30?style=for-the-badge&logo=linkedin&logoColor=C4B5FD)](https://www.linkedin.com/in/ayselsudeaydogan)
+[![Personal email](https://img.shields.io/badge/Personal_Email-211A30?style=for-the-badge&logo=gmail&logoColor=C4B5FD)](mailto:ayselsude58@gmail.com)
+[![Work email](https://img.shields.io/badge/Work_Email-211A30?style=for-the-badge&logoColor=C4B5FD)](mailto:sudeaydogan@eoailab.com)
+[![Website](https://img.shields.io/badge/EOAI_Lab-211A30?style=for-the-badge)](https://www.eoailab.com)
 
-## 💻 Tech Stack
-
-### Programming Languages
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![C](https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black)
-![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-
-### Artificial Intelligence & Data Science
-
-![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white)
-![Hugging Face](https://img.shields.io/badge/Hugging_Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)
-![Scikit Learn](https://img.shields.io/badge/Scikit_Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
-![CatBoost](https://img.shields.io/badge/CatBoost-FFCC00?style=for-the-badge&logoColor=black)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
-![ChromaDB](https://img.shields.io/badge/ChromaDB-8B5CF6?style=for-the-badge)
-![SHAP](https://img.shields.io/badge/SHAP-7C3AED?style=for-the-badge)
-
-### Backend & Databases
-
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![REST API](https://img.shields.io/badge/REST_API-6D28D9?style=for-the-badge)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-
-### Development Tools
-
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
-![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
-![Google Colab](https://img.shields.io/badge/Google_Colab-F9AB00?style=for-the-badge&logo=googlecolab&logoColor=white)
-![macOS](https://img.shields.io/badge/macOS-000000?style=for-the-badge&logo=apple&logoColor=white)
-
----
-
-## 🚀 EOAI Lab
-
-<div align="center">
-
-<a href="https://www.eoailab.com">
-  <img src="https://img.shields.io/badge/EOAI_LAB-Explore_Our_Work-7C3AED?style=for-the-badge&logo=rocket&logoColor=white"/>
-</a>
-
-</div>
-
-As the CTO of EOAI Lab, I work on the technical direction
-of AI-driven products, combining software engineering,
-machine learning, research, and product development.
-
-Our focus is on transforming artificial intelligence
-into practical solutions for real-world challenges.
-
-🌐 **Website:** [eoailab.com](https://www.eoailab.com)
-
-📩 **Business inquiries:** [sudeaydogan@eoailab.com](mailto:sudeaydogan@eoailab.com)
-
----
-
-## 📊 GitHub Analytics
-
-<div align="center">
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=ayselsudeaydogan&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=A78BFA&icon_color=8B5CF6"/>
-
-<img width="49%" src="https://streak-stats.demolab.com?user=ayselsudeaydogan&theme=tokyonight&hide_border=true&background=0D1117&ring=8B5CF6&fire=A78BFA&currStreakLabel=A78BFA"/>
-
-<br/>
-
-<img width="60%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ayselsudeaydogan&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=A78BFA"/>
-
-</div>
-
-### 📈 Contribution Activity
-
-<div align="center">
-
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=ayselsudeaydogan&bg_color=0D1117&color=A78BFA&line=8B5CF6&point=FFFFFF&area=true&hide_border=true"/>
-
-</div>
-
----
-
-## 🌐 Let's Connect
-
-<div align="center">
-
-<a href="https://www.linkedin.com/in/ayselsudeaydogan">
-  <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-
-<a href="mailto:ayselsude58@gmail.com">
-  <img src="https://img.shields.io/badge/Personal_Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
-
-<a href="mailto:sudeaydogan@eoailab.com">
-  <img src="https://img.shields.io/badge/Business_Email-7C3AED?style=for-the-badge&logo=maildotru&logoColor=white"/>
-</a>
-
-<a href="https://www.eoailab.com">
-  <img src="https://img.shields.io/badge/EOAI_Lab-18181B?style=for-the-badge&logo=googlechrome&logoColor=white"/>
-</a>
-
-<br/><br/>
-
-**Open to collaborations, research, and meaningful conversations about technology.**
-
-<br/>
-
-<i>Always curious. Always building. Always evolving.</i>
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:49297A,100:8B5CF6&height=120&section=footer"/>
+*Still curious. Still building. Never done learning.*
 
 </div>
